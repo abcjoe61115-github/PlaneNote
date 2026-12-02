@@ -1,5 +1,15 @@
 # PlaneNote 1.0.0
 
+## 示範影片與截圖 / Video and screenshots
+
+[查看動態示範與四張功能截圖 / View the animated demo and four screenshots](https://github.com/abcjoe61115-github/PlaneNote#示範影片--demo)
+
+[下載 25 秒 1080p MP4 / Download the 25-second 1080p MP4](https://github.com/abcjoe61115-github/PlaneNote/releases/download/v1.0.0/PlaneNote-demo-zh-TW.mp4)
+
+影片為繁體中文靜音實際操作，使用獨立示範資料。安裝檔及其校驗碼不變。
+
+The silent walkthrough uses the actual application with Traditional Chinese labels and isolated sample data. The installer and its checksum are unchanged.
+
 ## 繁體中文
 
 Windows x64 桌面便利貼，由 XieChengZhe 開發。

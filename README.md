@@ -10,6 +10,28 @@
 
 [繁體中文](#繁體中文) · [English](#english) · [下載 / Download](https://github.com/abcjoe61115-github/PlaneNote/releases/latest) · [問題回報 / Issues](https://github.com/abcjoe61115-github/PlaneNote/issues)
 
+## 示範影片 / Demo
+
+25 秒實際操作：上方收合、編輯筆記、Markdown 與圖片整理。繁體中文、靜音，使用獨立示範資料。
+
+A 25-second walkthrough of the actual app: foldaway mode, note editing, Markdown, and images. Traditional Chinese, silent, and recorded with sample data.
+
+[![PlaneNote 操作示範 / Product demonstration](assets/demo/PlaneNote-demo-preview.gif)](https://github.com/abcjoe61115-github/PlaneNote/blob/main/assets/demo/PlaneNote-demo-zh-TW.mp4)
+
+**[觀看 MP4 / Watch MP4](https://github.com/abcjoe61115-github/PlaneNote/blob/main/assets/demo/PlaneNote-demo-zh-TW.mp4)** · **[下載 1080p MP4 / Download 1080p MP4](https://github.com/abcjoe61115-github/PlaneNote/releases/download/v1.0.0/PlaneNote-demo-zh-TW.mp4)**
+
+## 功能截圖 / Screenshots
+
+點擊截圖可查看原圖。畫面均為示範資料，不包含個人筆記。
+
+Click a screenshot to view it at full size. All screens use sample data, without personal notes.
+
+| 筆記編輯 / Note editing | Markdown 即時預覽 / Live Markdown preview |
+| --- | --- |
+| [![筆記編輯 / Note editing](assets/screenshots/note-editor.png)](assets/screenshots/note-editor.png) | [![Markdown 即時預覽 / Live Markdown preview](assets/screenshots/markdown-editor.png)](assets/screenshots/markdown-editor.png) |
+| **圖片整理 / Image organization** | **大圖預覽 / Image preview** |
+| [![圖片整理 / Image organization](assets/screenshots/image-library.png)](assets/screenshots/image-library.png) | [![大圖預覽 / Image preview](assets/screenshots/image-preview.png)](assets/screenshots/image-preview.png) |
+
 ---
 
 ## 繁體中文
