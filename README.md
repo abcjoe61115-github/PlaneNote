@@ -42,7 +42,7 @@ PlaneNote 是由 **XieChengZhe** 開發的 Windows 桌面便利貼與筆記工�
 ### 下載與安裝
 
 1. 前往 [最新版本](https://github.com/abcjoe61115-github/PlaneNote/releases/latest)。
-2. 在 **Assets** 下載 `PlaneNote Setup 1.0.0.exe`；GitHub 自動提供的 Source code 壓縮檔僅含本產品頁文件，不含應用程式原始碼。
+2. 在 **Assets** 下載 `PlaneNote.Setup.1.0.0.exe`；GitHub 自動提供的 Source code 壓縮檔僅含本產品頁文件，不含應用程式原始碼。
 3. 如需核對檔案，下載同一版本的 `SHA256SUMS-1.0.0.txt`，比較 SHA-256。
 4. 執行安裝程式，選擇安裝位置，完成後啟動 PlaneNote。
 
@@ -51,7 +51,7 @@ PlaneNote 是由 **XieChengZhe** 開發的 Windows 桌面便利貼與筆記工�
 PowerShell 檔案核對範例：
 
 ```powershell
-Get-FileHash -LiteralPath '.\PlaneNote Setup 1.0.0.exe' -Algorithm SHA256
+Get-FileHash -LiteralPath '.\PlaneNote.Setup.1.0.0.exe' -Algorithm SHA256
 ```
 
 更新前請先匯出完整 JSON 或建立備份，並完全關閉程式後再執行新版安裝程式。
@@ -120,7 +120,7 @@ This repository hosts product documentation, installer downloads, and issue trac
 ### Download and install
 
 1. Open the [latest release](https://github.com/abcjoe61115-github/PlaneNote/releases/latest).
-2. Under **Assets**, download `PlaneNote Setup 1.0.0.exe`. GitHub's automatic Source code archives contain only this product repository's documentation, not application source code.
+2. Under **Assets**, download `PlaneNote.Setup.1.0.0.exe`. GitHub's automatic Source code archives contain only this product repository's documentation, not application source code.
 3. To verify file integrity, download `SHA256SUMS-1.0.0.txt` from the same release and compare the SHA-256 hash.
 4. Run the installer, choose an installation location, and launch PlaneNote.
 
@@ -129,7 +129,7 @@ The installer is currently **unsigned**. Windows may show an unknown publisher o
 PowerShell verification example:
 
 ```powershell
-Get-FileHash -LiteralPath '.\PlaneNote Setup 1.0.0.exe' -Algorithm SHA256
+Get-FileHash -LiteralPath '.\PlaneNote.Setup.1.0.0.exe' -Algorithm SHA256
 ```
 
 Before updating, export a complete JSON backup or create a backup, then fully close the application before running the newer installer.

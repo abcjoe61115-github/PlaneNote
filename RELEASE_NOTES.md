@@ -11,7 +11,7 @@ Windows x64 桌面便利貼，由 XieChengZhe 開發。
 - Markdown、Word、UTF-8 TXT 與完整 JSON 匯出。
 - 提醒、回收筒、備份管理及本機 `library/` 單向副本。
 
-**下載：**請選擇下方 Assets 中的 `PlaneNote Setup 1.0.0.exe`。`SHA256SUMS-1.0.0.txt` 提供安裝檔 SHA-256。
+**下載：**請選擇下方 Assets 中的 `PlaneNote.Setup.1.0.0.exe`。`SHA256SUMS-1.0.0.txt` 提供安裝檔 SHA-256。
 
 **安裝提醒：**目前安裝檔未簽章，可能出現未知發行者或 SmartScreen 提示。請核對來源及檔案；不要停用系統防護。
 
@@ -30,7 +30,7 @@ A Windows x64 desktop notes application by XieChengZhe.
 - Markdown, Word, UTF-8 TXT, and complete JSON exports.
 - Reminders, a recycle bin, backup management, and a one-way local `library/` copy.
 
-**Download:** Select `PlaneNote Setup 1.0.0.exe` under Assets. `SHA256SUMS-1.0.0.txt` provides its SHA-256 hash.
+**Download:** Select `PlaneNote.Setup.1.0.0.exe` under Assets. `SHA256SUMS-1.0.0.txt` provides its SHA-256 hash.
 
 **Installation notice:** This installer is unsigned. Windows may display an unknown publisher or SmartScreen prompt. Verify the source and file; do not disable system protections.
 
